@@ -1,0 +1,63 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-background text-text-primary font-body antialiased;
+  }
+}
+
+@layer components {
+  .case-card {
+    @apply bg-surface border border-border rounded-lg overflow-hidden transition-all duration-300 hover:border-primary/50 hover:shadow-lg hover:shadow-primary/5;
+  }
+
+  .status-pill {
+    @apply inline-block px-3 py-1 text-xs font-semibold rounded-full uppercase tracking-wider;
+  }
+
+  .status-reported {
+    @apply bg-text-secondary/20 text-text-secondary;
+  }
+
+  .status-fir_filed {
+    @apply bg-warning-yellow/20 text-warning-yellow;
+  }
+
+  .status-arrested {
+    @apply bg-primary/20 text-primary;
+  }
+
+  .status-trial {
+    @apply bg-warning-yellow/20 text-warning-yellow;
+  }
+
+  .status-verdict {
+    @apply bg-primary/20 text-primary;
+  }
+
+  .status-convicted {
+    @apply bg-verdict-green/20 text-verdict-green;
+  }
+
+  .status-acquitted {
+    @apply bg-danger-red/20 text-danger-red;
+  }
+
+  .status-appeal {
+    @apply bg-warning-yellow/20 text-warning-yellow;
+  }
+
+  .btn-primary {
+    @apply bg-primary text-white px-6 py-2 rounded-lg font-medium transition-colors duration-200 hover:bg-muted-red focus:outline-none focus:ring-2 focus:ring-primary/50;
+  }
+
+  .btn-outline {
+    @apply border border-border text-text-primary px-6 py-2 rounded-lg font-medium transition-colors duration-200 hover:border-primary hover:text-primary;
+  }
+
+  .input-field {
+    @apply w-full bg-surface border border-border rounded-lg px-4 py-2.5 text-text-primary placeholder-text-secondary/50 focus:outline-none focus:border-primary transition-colors duration-200;
+  }
+}

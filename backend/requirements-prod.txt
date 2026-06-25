@@ -1,0 +1,5 @@
+# Production dependencies (add to requirements.txt)
+psycopg2-binary>=2.9.0
+spacy>=3.7.0
+scrapy>=2.11.0
+cloudinary>=1.36.0
